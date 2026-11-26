@@ -39,7 +39,7 @@
 | Project | Development Stack & Links |
 | :--- | :--- |
 | **🏢 Human Resources Management System Database**<br>`HR_DATABASE_DB` | 🔹 **Database Engine:** Microsoft SQL Server (SSMS)<br>🔹 **Programming Language:** T-SQL<br>🔗 **Project Link:** [View Repository](https://github.com/omarabouhmoud/HR_DATABASE_DB) |
-| **🚀 End-to-End Sales ETL Pipeline & BI Dashboard**<br>`HR-ETL-Pipeline` | 🔹 **Data Engineering:** Python (`Pandas`, `SQLAlchemy`, `pyodbc`)<br>🔹 **Database & BI:** Microsoft SQL Server (SSMS) & Power BI<br>🔗 **Project Link:** [View Repository](https://github.com) |
+| **🚀 End-to-End Sales ETL Pipeline & BI Dashboard**<br>`HR-ETL-Pipeline` | 🔹 **Data Engineering:** Python (`Pandas`, `SQLAlchemy`, `pyodbc`)<br>🔹 **Database & BI:** Microsoft SQL Server (SSMS) & Power BI<br>🔗 **Project Link:** [View Repository](https://github.com/omarabouhmoud/HR-ETL-Pipeline) |
 
 # 📊 GitHub Stats:
 
