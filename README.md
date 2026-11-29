@@ -1,6 +1,3 @@
-<img width="803" height="184" alt="image" src="https://github.com/user-attachments/assets/ffac1be3-1516-4ad0-a0c3-cb3871ab56bf" /><p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=false&text=Omar+Abuhmoud&textBg=false&fontColor=fa&fontSize=70&fontAlign=49&fontAlignY=50&rotate=0&strokeWidth=0&desc=Software+Engineer&descSize=20&descAlign=63&descAlignY=62" />
-</p>
 
 <h1>👋 Hi I'm Omar Abuhmoud</h1>
 
