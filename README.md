@@ -1,4 +1,4 @@
-<p align="center">
+<img width="803" height="184" alt="image" src="https://github.com/user-attachments/assets/ffac1be3-1516-4ad0-a0c3-cb3871ab56bf" /><p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&height=300&color=gradient&section=header&reversal=false&text=Omar+Abuhmoud&textBg=false&fontColor=fa&fontSize=70&fontAlign=49&fontAlignY=50&rotate=0&strokeWidth=0&desc=Software+Engineer&descSize=20&descAlign=63&descAlignY=62" />
 </p>
 
@@ -39,7 +39,7 @@
 | Project | Development Stack & Links |
 | :--- | :--- |
 | **🏢 Human Resources Management System Database**<br>`HR_DATABASE_DB` | 🔹 **Database Engine:** Microsoft SQL Server (SSMS)<br>🔹 **Programming Language:** T-SQL<br>🔗 **Project Link:** [View Repository](https://github.com/omarabouhmoud/HR_DATABASE_DB) |
-| **🚀 End-to-End Sales ETL Pipeline & BI Dashboard**<br>`HR-ETL-Pipeline` | 🔹 **Data Engineering:** Python (`Pandas`, `SQLAlchemy`, `pyodbc`)<br>🔹 **Database & BI:** Microsoft SQL Server (SSMS) & Power BI<br>🔗 **Project Link:** [View Repository](https://github.com/omarabouhmoud/HR-ETL-Pipeline) |
+| **🚀 End-to-End Sales ETL Pipeline & BI Dashboard**<br>`Sales-ETL-Pipeline` | 🔹 **Data Engineering:** Python (`Pandas`, `SQLAlchemy`, `pyodbc`)<br>🔹 **Database & BI:** Microsoft SQL Server (SSMS) & Power BI<br>🔗 **Project Link:** [View Repository](https://github.com/omarabouhmoud/HR-ETL-Pipeline) |
 
 # 📊 GitHub Stats:
 
